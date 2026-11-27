@@ -6,8 +6,6 @@
 
 Materialize Admin / React é a implementação em React do layout admin Materialize: 5 templates irmãos compartilham as mesmas 25 telas e a mesma identidade visual, um por stack. Este aqui é feito com React 19 e hooks, estilizado com Materialize 2.2 (@materializecss/materialize). Autenticação e dados são fictícios, então a aplicação inteira roda sem backend. Vem com tema claro e escuro, três idiomas e configuração de PWA.
 
-Demonstração ao vivo: https://template.dev.br/preview/materialize-admin-react/
-
 ## Páginas incluídas
 
 25 páginas de rota em `src/pages/`:
@@ -109,11 +107,7 @@ Este repositório é uma de 5 implementações do mesmo layout admin Materialize
 - Laravel 11 + Blade: https://github.com/danilo62x/materialize-admin-laravel
 - Static HTML: https://github.com/danilo62x/materialize-admin-html
 
-O catálogo completo de templates gratuitos e pagos está em https://template.dev.br
-
-## Apoie o projeto
-
-Este template é gratuito e licenciado sob MIT. Se ele te poupar tempo, você pode apoiar o trabalho com uma doação em https://template.dev.br/doar?template=materialize-admin-react
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 
